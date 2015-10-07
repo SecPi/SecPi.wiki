@@ -3,7 +3,7 @@
 ## RabbitMQ
 
 Configuration for RabbitMQ Server with SSL.
-Edit /etc/rabbitmq/rabbitmq.config:
+Edit `/etc/rabbitmq/rabbitmq.config`:
 
 	[
 	  {rabbit, [
