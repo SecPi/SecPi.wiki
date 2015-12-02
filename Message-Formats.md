@@ -60,3 +60,14 @@
 }
 ```
 
+## Data
+
+* Queue: `data`
+* Format: Binary
+* Required Fields: 
+* Sender: Worker
+* Listener: Manager
+
+```
+file as byte array
+```
