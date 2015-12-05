@@ -3,6 +3,10 @@ This is implemented using an abstract base class from which custom sensors can b
 ```python
 from tools.sensor import Sensor
 ```
+Then a new derived class can be created:
+```python
+class MyCoolSensor(Sensor):
+```
 
 The init method gets three parameters passed to it like this:
 ```python
@@ -23,3 +27,8 @@ def deactivate(self):
 
 * __activate__: This method is called when the sensor should start to listen to events and post alarms.
 * __deactivate__: This method is called when the sensor should stop listening to events. This is used to clean up any possible open connections, because after a call to this method the sensor object might be destroyed.
+
+The base class has an `alarm` method that can be called to send an alarm to the manager:
+```python
+self.alarm("My sensor detected an event!")
+``` 
