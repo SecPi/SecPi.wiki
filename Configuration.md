@@ -22,4 +22,6 @@ Add User:
      rabbitmqctl set_permissions secpi ".*" ".*" ".*"
 
 Enable Web Admin:
+```
      rabbitmq-plugins enable rabbitmq_management
+```
