@@ -17,11 +17,12 @@ Edit `/etc/rabbitmq/rabbitmq.config`:
 	].
 
 Add User:
-
-     rabbitmqctl add_user secpi <password>
-     rabbitmqctl set_permissions secpi ".*" ".*" ".*"
+```
+rabbitmqctl add_user secpi <password>
+rabbitmqctl set_permissions secpi ".*" ".*" ".*"
+```
 
 Enable Web Admin:
 ```
-     rabbitmq-plugins enable rabbitmq_management
+rabbitmq-plugins enable rabbitmq_management
 ```
