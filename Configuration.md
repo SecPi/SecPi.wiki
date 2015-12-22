@@ -32,5 +32,5 @@ Make secpi user admin:
 rabbitmqctl set_user_tags secpi administrator
 ```
 
-Create and move certificates: e.g. /etc/rabbitmq/ssl.
+Create and move certificates: e.g. /etc/rabbitmq/ssl.  
 Make sure your SD card has at least 8 GB of memory. (needed for rabbitmq)
