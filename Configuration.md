@@ -15,3 +15,10 @@ Edit `/etc/rabbitmq/rabbitmq.config`:
 	                    {fail_if_no_peer_cert,false}]}
 	   ]}
 	].
+
+Add User:
+    rabbitmqctl add_user secpi <password>
+    rabbitmqctl set_permissions secpi ".*" ".*" ".*"
+
+Enable Web Admin:
+    rabbitmq-plugins enable rabbitmq_management
