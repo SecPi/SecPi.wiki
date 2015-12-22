@@ -26,3 +26,8 @@ Enable Web Admin:
 ```
 rabbitmq-plugins enable rabbitmq_management
 ```
+
+Make secpi user admin:
+```
+rabbitmqctl set_user_tags secpi administrator
+```
