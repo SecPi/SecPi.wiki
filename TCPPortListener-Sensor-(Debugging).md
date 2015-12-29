@@ -7,8 +7,8 @@ The TCP port listener sensor is a sensor which can be used for debugging and exp
 **Sample Config:**  
 ```"sensors": [  
     {  
-     "id": 299,  
-"module": "tcpportlistener",  
+    "id": 299,  
+    "module": "tcpportlistener",  
 "class": "TCPPortListener",  
 "params": {  
 "test": "Test",  
