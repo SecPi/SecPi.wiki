@@ -8,4 +8,4 @@
     * [Speaker](https://github.com/dgray10/SecPi/wiki/Speaker-Action)
     * [Webcam](https://github.com/dgray10/SecPi/wiki/Webcam-Action)
   * Notifications
-    * Mail
+    * [Mail](https://github.com/dgray10/SecPi/wiki/Mail-Notification)
