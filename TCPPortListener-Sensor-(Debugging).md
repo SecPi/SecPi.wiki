@@ -4,7 +4,7 @@ The TCP port listener sensor is a sensor which can be used for debugging and exp
 * ip - IP address where the socket will listen.
 * port - TCP port where the socket will listen.
 
-**Sample Config:**
+**Sample Config:**  
 ```"sensors": [  
     {  
      "id": 299,  
