@@ -5,14 +5,16 @@ The TCP port listener sensor is a sensor which can be used for debugging and exp
 * port - TCP port where the socket will listen.
 
 **Sample Config:**  
-    "sensors": [  
-    {  
-        "id": 299,  
-        "module": "tcpportlistener",  
-        "class": "TCPPortListener",  
-        "params": {   
-        "ip": "192.168.0.100",  
-        "port": "6000"  
-                  }  
-    }  
+```json
+"sensors": [
+        {
+            "id": 299,
+            "module": "tcpportlistener",
+            "class": "TCPPortListener",
+            "params": {
+                "ip": "192.168.0.100",
+                "port": "6000"
+            }
+        }
     ]
+```
