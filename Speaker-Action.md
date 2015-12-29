@@ -1,4 +1,4 @@
-The Speaker uses the audio interface of the Raspberry Pi in order to play an audio file. The volume is always set to the highest setting. For supported audio formats please check https://www.pygame.org/docs/ref/music.html.
+The Speaker uses the audio interface of the Raspberry Pi in order to play an audio file. The volume is always set to the highest setting/value. For supported audio formats please check https://www.pygame.org/docs/ref/music.html.
 
 **Parameters:**
 * path_to_audio - Path for the audio file to be played.
