@@ -37,7 +37,7 @@ Make sure your SD card has at least 8 GB of memory. (needed for rabbitmq)
 
 ## WebUI  
 
-Make sure that you have a .htdigest file for authentication.
+Make sure that you have a .htdigest file for authentication. The file can be created with the corresponding script in the webinterface directory (`./create_htdigest <username> <password>`).
 
 ## Miscancelous  
 
