@@ -7,5 +7,5 @@
     * [Buzzer](https://github.com/dgray10/SecPi/wiki/Buzzer-Action)
     * [Speaker](https://github.com/dgray10/SecPi/wiki/Speaker-Action)
     * [Webcam](https://github.com/dgray10/SecPi/wiki/Webcam-Action)
-  * Notifications
+  * [Notifications](https://github.com/dgray10/SecPi/wiki/Notifiers)
     * [Mail](https://github.com/dgray10/SecPi/wiki/Mail-Notification)
