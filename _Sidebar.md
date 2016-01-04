@@ -9,4 +9,5 @@
     * [Webcam](https://github.com/dgray10/SecPi/wiki/Webcam-Action)
   * [Notifications](https://github.com/dgray10/SecPi/wiki/Notifiers)
     * [Mail](https://github.com/dgray10/SecPi/wiki/Mail-Notification)
+    * Twitter
 * [Installation & Operation Requirements](https://github.com/dgray10/SecPi/wiki/Installation-&-Operation-Requirements)
