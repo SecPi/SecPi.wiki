@@ -16,6 +16,9 @@ Edit `/etc/rabbitmq/rabbitmq.config`:
 	   ]}
 	].
 
+For certificate generation see: https://github.com/Berico-Technologies/CMF-AMQP-Configuration
+
+
 Add User:
 ```
 rabbitmqctl add_user secpi <password>
