@@ -13,3 +13,7 @@
     * [Twitter](https://github.com/dgray10/SecPi/wiki/Twitter-Notification)
     * Dropbox (experimental)
 * [Installation & Operation Requirements](https://github.com/dgray10/SecPi/wiki/Installation-&-Operation-Requirements)
+* Release Notes
+  * SecPi 1.0.0
+* Roadmap
+  * SecPi 1.1
