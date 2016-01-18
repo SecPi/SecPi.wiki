@@ -2,6 +2,6 @@ The temperature sensor is able to detect if the temperature within a room is not
 
 **Parameters for the Sensor:**
 * device_id - Serial number/id under which the sensor will appear at /sys/bus/w1/devices/.
-* min - Minimum temperature where the sensor doesn't trigger.
-* max - Maximum temperature where the sensor doesn't trigger.
+* min - Minimum temperature which is allowed.
+* max - Maximum temperature which is allowed.
 * bouncetime - Time where the sensor will not trigger again after it detected something.
