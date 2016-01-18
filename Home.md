@@ -14,7 +14,7 @@ Welcome to the SecPi wiki!
   * [Notifications](https://github.com/dgray10/SecPi/wiki/Notifiers)
     * [Mail](https://github.com/dgray10/SecPi/wiki/Mail-Notification)
     * [Twitter](https://github.com/dgray10/SecPi/wiki/Twitter-Notification)
-    * Dropbox (experimental)
+    * [Dropbox (experimental)](https://github.com/dgray10/SecPi/wiki/Dropbox-Notification)
 * [Installation & Operation Requirements](https://github.com/dgray10/SecPi/wiki/Installation-&-Operation-Requirements)
 * Release Notes
   * SecPi 1.0.0
