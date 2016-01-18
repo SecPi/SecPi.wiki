@@ -3,3 +3,5 @@
 * Status Queue: Queue where you can request status of all services and see who responds. (see #43)
 * Fancy Config Page: A page where you can easily add a sensor or notifier with a preconfigured form. (see #22)
 * Home Automation Integration: Integrate with home automation systems like homekit etc. (see #21)
+* Make SecPi work with Python3
+* IPv6 Support
