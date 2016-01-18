@@ -8,9 +8,9 @@ Edit `/etc/rabbitmq/rabbitmq.config`:
 	[
 	  {rabbit, [
 	     {ssl_listeners, [5671]},
-	     {ssl_options, [{cacertfile,"/certs/ca/cacert.pem"},
-	                    {certfile,"/certs/server/server.secpi.local.cert.pem"},
-	                    {keyfile,"/certs/server/server.secpi.local.key.pem"},
+	     {ssl_options, [{cacertfile,"/opt/secpi/certs/ca/cacert.pem"},
+	                    {certfile,"/opt/secpi/certs/mq-server.secpi.local.cert.pem"},
+	                    {keyfile,"/opt/secpi/certs/mq-server.secpi.local.key.pem"},
 	                    {verify,verify_peer},
 	                    {fail_if_no_peer_cert,false}]}
 	   ]}
