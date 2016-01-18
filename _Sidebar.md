@@ -15,5 +15,4 @@
 * [Installation & Operation Requirements](https://github.com/dgray10/SecPi/wiki/Installation-&-Operation-Requirements)
 * Release Notes
   * SecPi 1.0.0
-* Roadmap
-  * SecPi 1.1
+* [Roadmap](https://github.com/dgray10/SecPi/wiki/Roadmap)
