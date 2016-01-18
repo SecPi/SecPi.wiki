@@ -16,6 +16,12 @@ Edit `/etc/rabbitmq/rabbitmq.config`:
 	   ]}
 	].
 
+The installer automatically generates a certificate authority and the required certificates. There is also a `gen_cert.sh` script which generates a certificate for a worker. It can be used as following:
+```
+gen_cert.sh <name> <extensions>
+e.g.: (for a worker)
+gen_cert.sh worker2.secpi.local client
+```
 For certificate generation see: https://github.com/Berico-Technologies/CMF-AMQP-Configuration
 
 
