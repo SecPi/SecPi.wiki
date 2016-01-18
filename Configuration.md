@@ -22,7 +22,7 @@ gen_cert.sh <name> <extensions>
 e.g.: (for a worker)
 gen_cert.sh worker2.secpi.local client
 ```
-For certificate generation see: https://github.com/Berico-Technologies/CMF-AMQP-Configuration
+For more information and scripts see: https://github.com/Berico-Technologies/CMF-AMQP-Configuration
 
 
 Add User:
