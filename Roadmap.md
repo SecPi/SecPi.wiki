@@ -5,3 +5,4 @@
 * Home Automation Integration: Integrate with home automation systems like homekit etc. (see [#21](/dgray10/SecPi/issues/21))
 * Make SecPi work with Python3
 * IPv6 Support
+* SMS Notification
