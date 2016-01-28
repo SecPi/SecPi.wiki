@@ -6,3 +6,4 @@
 * Make SecPi work with Python3
 * IPv6 Support
 * SMS Notification
+* UPS support
