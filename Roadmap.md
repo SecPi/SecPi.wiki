@@ -7,3 +7,4 @@
 * IPv6 Support
 * SMS Notification
 * UPS support
+* Make advanced parameters (data timeout, holddown state) configurable via webui
