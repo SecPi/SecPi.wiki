@@ -18,3 +18,7 @@ If you don't have git installed you can install it using your distributions pack
 You can also download the latest snapshot from the Github page. On the main page click on the "Download ZIP" button.
 ![Download latest snapshot](http://i.imgur.com/rblhzXS.png)
 After downloading the file, extract it to a folder of your liking. This won't be the final installation location, so you can extract it for example to your home directory.
+
+
+##### Next Step
+[Installing Requirements](Installation Requirements)
