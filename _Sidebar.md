@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](/dgray10/SecPi/wiki/)
 * [Installation](Installation)
 * [Configuration](Configuration)
 * Guides
