@@ -1,5 +1,4 @@
-##### Previous Step
-[Installing Requirements](Installation Requirements)
+**Previous Step:** [Installing Requirements](Installation Requirements)
 
 
 This section describes which requirements need to be installed before the installation and which will be installed during the installation.
@@ -35,5 +34,4 @@ netifaces
 For an always up to date list see [the source code](../blob/master/requirements.txt).
 
 
-##### Next Step
-[Installing SecPi](Installation SecPi)
+**Next Step:** [Installing SecPi](Installation SecPi)
