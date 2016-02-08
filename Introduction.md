@@ -26,8 +26,8 @@ Sensors, actions and notifiers are modules you can add to your SecPi setup. SecP
 # Setups, Zones & Sensors
 In order to make SecPi manageable we introduced a flexible structure which should fulfill most configuration needs. The terms Zone and Setup will be explained with the example map which can be seen in figure 2. The figure shows a map which includes three Raspberry Pis (Pi1-3) with sensors and actions. The blue sensors are PIR motion sensors which will trigger when someone tries to break into the front door or through the terrace. The red sensor measures the temperature and will trigger if temperature goes out of the specified range (e.g. something starts to burn). Additionally we have a buzzer (audio symbol) which makes noise and a webcam (cam symbol) which takes pictures when an alarm is raised.
 
-![](http://i.imgur.com/LMsBfKV.png)
+![](http://i.imgur.com/LMsBfKV.png)  
 _Figure 2 - Example map_  
 
-A **zone** is an area which contains a certain amounts of sensors. A sensor can only be part of one zone. In the example given above we could define two zones: 1-Hallway&Kitchen and 2-Livingroom. Zone 1 would include the PIR motion sensor at the front door and the temperature sensor from the kitchen. Zone 2 would include the PIR motion sensor close to the terrace door. As we can see in this example a zone is solely based on its sensors and can span around multiple Pis/workers.
+A **zone** is an area which contains a certain amounts of sensors. A sensor can only be part of one zone. In the example given above we could define two zones: 1-Hallway&Kitchen and 2-Livingroom. Zone 1 would include the PIR motion sensor at the front door and the temperature sensor from the kitchen. Zone 2 would include the PIR motion sensor close to the terrace door. As we can see in this example a zone is solely based on its sensors and can span around multiple Pis/workers.  
 A **setup** consists of one or multiple zones and is the whole area which should be monitored.
