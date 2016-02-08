@@ -1,4 +1,3 @@
-# Download the Project
 You first have to download the source code of the project. There are two ways to do this:
 
 ## Download from Release Page
