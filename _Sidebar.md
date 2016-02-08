@@ -2,7 +2,7 @@
 * Guides
   * [Introduction to SecPi](Introduction)
   * [Installation](Installation)
-  * [Example Configuration](Configuration)
+  * [Configuration](Configuration)
 * Customization
   * [Sensors](Sensors)
     * [GPIO Sensor (PIR)](GPIO-Sensor)
