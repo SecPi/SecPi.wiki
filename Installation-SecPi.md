@@ -1,3 +1,5 @@
+**Previous Step:** [Installing Requirements](Installation Requirements)
+
 To install SecPi on your system simply start the `install.sh` script inside the previously downloaded folder.
 ```
 Mon Feb 08 14:44:15 root@raspberrypi2 on /dev/pts/0
