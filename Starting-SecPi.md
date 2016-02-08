@@ -10,6 +10,21 @@ Following three startup scripts are installed (for a complete installation):
 
 All scripts support the default service command: `start`, `stop`, `restart`, `status`
 
+# First Start
+After a new install you should start the manager and webinterface first. You will have to do some configuration before you can start the worker.
+
+To start the two service enter the following commands:
+```
+/etc/init.d/secpi-manager start
+/etc/init.d/secpi-webinterface start
+```
+
+After configuring the necessary things (see [Configuration](Configuration)) you can start the worker:
+```
+/etc/init.d/secpi-worker start
+```
+
+
 # Common Problems
 If there is an error in the initial config file sometimes the service fails to start. To check if the service is working use the `status` command of the startup scripts:
 ```
