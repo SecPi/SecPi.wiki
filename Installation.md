@@ -1,4 +1,4 @@
-This page describes how to install SecPi on your own Raspberry PI. The guide will show you how to prepare the requirements, download the project and install it on your system.
+This page describes how to install SecPi on your own Raspberry Pi. The guide will show you how to prepare the requirements, download the project and install it on your system.
 
 # Download the Project
 You first have to download the source code of the project. There are two ways to do this:
@@ -28,14 +28,15 @@ This section describes which requirements need to be installed before the instal
 ## Required OS Packages
 
 The following packages are required before the installation:
-* `rabbitmq-server`: Message Queueing Server (communication between manager, webinterface and worker)
+* `rabbitmq-server`: Message Queueing Server (communication between manager, webinterface and worker). **Only required on manager!**
 * `python-pip`: installation tool for python modules
 * `python-dev`: required for netifaces python module
 
 To install on debian/raspbian:
 ```
 apt-get update
-apt-get install rabbitmq-server python-pip python-dev
+apt-get install python-pip python-dev
+apt-get install rabbitmq-server
 ```
 
 ## Installed Python Packages
@@ -52,5 +53,34 @@ tweepy
 logging
 netifaces
 ```
-For an always up to date list see [the source code](/dgray10/SecPi/blob/master/requirements.txt).
+For an always up to date list see [the source code](../blob/master/requirements.txt).
 
+# Install SecPi
+To install SecPi on your system simply start the `install.sh` script inside the previously downloaded folder.
+```
+Mon Feb 08 14:44:15 root@raspberrypi2 on /dev/pts/0
+~/secpi/dev# ./install.sh 
+  _________            __________.__                    
+ /   _____/ ____   ____\______   \__|                   
+ \_____  \_/ __ \_/ ___\|     ___/  |                   
+ /        \  ___/\  \___|    |   |  |                   
+/_______  /\___  >\___  >____|   |__|                   
+        \/     \/     \/                                
+.___                 __         .__  .__                
+|   | ____   _______/  |______  |  | |  |   ___________ 
+|   |/    \ /  ___/\   __\__  \ |  | |  | _/ __ \_  __ \
+|   |   |  \\___ \  |  |  / __ \|  |_|  |_\  ___/|  | \/
+|___|___|  /____  > |__| (____  /____/____/\___  >__|   
+         \/     \/            \/               \/       
+...
+```
+The installer will ask you some things which are required for the installation. The following list describes what the entered values are used for.
+
+* **User and Group for SecPi:** This is the user under which secpi should run. Normally this will be the user and group `root` because SecPi will most likely require access to the GPIO ports.
+* **Installation Type:** There are three installation types available
+  * **_Complete installation:_** This will install the manager, webinterface and worker. For a new setup this will probably the best choice.
+  * **_Management Installation:_** This will only install the manager and webinterface. This can be used if the current Raspberry Pi doesn't have any sensors (e.g.: GPIO sensor) or actions (e.g.: webcam) attached. 
+  * **_Worker Installation:_** This should be used if you want to add another worker to your setup. It will only install the worker component on your Raspberry Pi.
+* **RabbitMQ Server IP and Port:** This is the IP and Port of the of the RabbitMQ Server. If this is a new complete/manager installation this will be the IP address of the current system. If you are installing an additional worker, this will be the IP address of the manager. The port will default to 5671, which in most cases will be correct.
+* **RabbitMQ User and Password:** SecPi uses this user and password to connect to the RabbitMQ Server. On a manager installation the user will be created and the required permissions will be set using `rabbitmqctl`.
+* **Generate CA and certificates?** SecPi uses SSL/TLS encrypted connections to the RabbitMQ Server to communicate securely over the network. The webinterface is also served via HTTPS. The encryption requires valid certificates to validate the identity of the clients (our scripts) and the server. If `yes` is choosen for this option a new _Certificate Authority_ will be generated inside the SecPi installation folder. This CA will then be used to automatically generate and sign certificates for SecPi. 
