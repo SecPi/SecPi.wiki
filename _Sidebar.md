@@ -1,10 +1,8 @@
 * [Home](/dgray10/SecPi/wiki/)
-* [Introduction](Introduction)
-* [Installation](Installation)
-* [Configuration](Configuration)
 * Guides
-  * Introduction to SecPi
-  * Example Configuration
+  * [Introduction to SecPi](Introduction)
+  * [Installation](Installation)
+  * [Example Configuration](Configuration)
 * Customization
   * [Sensors](Sensors)
     * [GPIO Sensor (PIR)](GPIO-Sensor)
