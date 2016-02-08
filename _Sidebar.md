@@ -1,9 +1,10 @@
-* [Configuration](https://github.com/dgray10/SecPi/wiki/Configuration)
+* [Installation](Installation)
+* [Configuration](Configuration)
 * Guides
   * Introduction to SecPi
   * Example Configuration
 * Customization
-  * [Sensors](https://github.com/dgray10/SecPi/wiki/Sensors)
+  * [Sensors](Sensors)
     * [GPIO Sensor (PIR)](https://github.com/dgray10/SecPi/wiki/GPIO-Sensor)
     * [Temperature Sensor](https://github.com/dgray10/SecPi/wiki/Temperature-Sensor)
     * [TCP Port Listener](https://github.com/dgray10/SecPi/wiki/TCPPortListener-Sensor-%28Debugging%29)
