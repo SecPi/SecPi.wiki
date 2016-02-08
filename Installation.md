@@ -74,7 +74,7 @@ Mon Feb 08 14:44:15 root@raspberrypi2 on /dev/pts/0
          \/     \/            \/               \/       
 ...
 ```
-The installer will ask you some things which are required for the installation. The following list describes what the entered values are used for.
+The installer will ask you some things which are required for the installation. The following list describes what the entered values are used for. Don't worry you won't have to read all this text before the installation. Just start the installation and if one options isn't clear check this list for its meaning.
 
 * **User and Group for SecPi:** This is the user under which secpi should run. Normally this will be the user and group `root` because SecPi will most likely require access to the GPIO ports.
 * **Installation Type:** There are three installation types available
@@ -84,3 +84,12 @@ The installer will ask you some things which are required for the installation. 
 * **RabbitMQ Server IP and Port:** This is the IP and Port of the of the RabbitMQ Server. If this is a new complete/manager installation this will be the IP address of the current system. If you are installing an additional worker, this will be the IP address of the manager. The port will default to 5671, which in most cases will be correct.
 * **RabbitMQ User and Password:** SecPi uses this user and password to connect to the RabbitMQ Server. On a manager installation the user will be created and the required permissions will be set using `rabbitmqctl`.
 * **Generate CA and certificates?** SecPi uses SSL/TLS encrypted connections to the RabbitMQ Server to communicate securely over the network. The webinterface is also served via HTTPS. The encryption requires valid certificates to validate the identity of the clients (our scripts) and the server. If `yes` is choosen for this option a new _Certificate Authority_ will be generated inside the SecPi installation folder. This CA will then be used to automatically generate and sign certificates for SecPi. 
+  * **_CA Domain:_** This is the domain name used for the certificate authority. If you have an existing DNS infrastructure you might want to set this to something specific, else you can leave the default of `secpi.local`. The only part where this might be important is the webinterface. The browser will show you a certificate error if the url you use to access the webinterface isn't the same as the name+domain of the certificate. This doesn't break the encrypted connection but will show you a warning in your browser, which you can accept/skip.
+  * **_Webserver Certificate Name:_** The name for the webserver certificate. If you are using DNS entries you should use the hostname of your Raspberry Pi. If you access your Pi with its IP address this isn't important and can be something like `web`. Some names are already reserved because they will be used to generate the client certificates for the RabbitMQ service. Currently the following names are reserved:
+    * manager
+    * webui
+    * mq-server
+    * worker1
+* **Webinterface User and Password:** You have to authenticate yourself before you can access the SecPi webinterface. The user you specify here can then be used to access the webinterface. After the installation you can change the password and add users using the webinterface itself. For more information see [the webinterface wiki page](Webinterface).
+* **RabbitMQ Config:** If this is a new installation and you didn't have previously used RabbitMQ we can configure the RabbitMQ service for your. This will copy a small config file with the SSL configuration to `/etc/rabbitmq`. 
+
