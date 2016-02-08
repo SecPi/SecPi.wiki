@@ -55,4 +55,4 @@ Mon Feb 08 23:38:20 root@raspberrypi2 on /dev/pts/0
 Feb 08 23:38:20 raspberrypi2 secpi-manager[12924]: Starting system secpi-manager daemon:.
 Feb 08 23:38:20 raspberrypi2 systemd[1]: Started LSB: SecPi Manager.
 ```
-The service is shown as **_"active (running)"_** and the spawned process with its process ID is shown.
+The service is marked as **_"active (running)"_** and the spawned process with its process ID is shown.
