@@ -30,3 +30,4 @@ In order to make SecPi manageable we introduced a flexible structure which shoul
 _Figure 2 - Example map_  
 
 A **zone** is an area which contains a certain amounts of sensors. A sensor can only be part of one zone. In the example given above we could define two zones: 1-Hallway&Kitchen and 2-Livingroom. Zone 1 would include the PIR motion sensor at the front door and the temperature sensor from the kitchen. Zone 2 would include the PIR motion sensor close to the terrace door. As we can see in this example a zone is solely based on its sensors and can span around multiple Pis/workers.
+A **setup** consists of one or multiple zones and is the whole area which should be monitored.
