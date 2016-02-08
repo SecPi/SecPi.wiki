@@ -36,3 +36,23 @@ python /opt/secpi/worker/worker.py /opt/secpi
 All three scripts require the path to the installation directory as an argument passed to it.
 
 Now you should be able to see the exception that is thrown and can check the appropriate config value in the `config.json` file of your component. You can cancel the execution of the script by pressing `Ctrl+c`.
+
+**When you try to start the service again it is important to use the `restart` command! If you just use `start` the system thinks it is already active and won't start it again!**
+
+### Valid Status
+The following is an example of a valid status output:
+```
+Mon Feb 08 23:38:20 root@raspberrypi2 on /dev/pts/0
+/opt/secpi# /etc/init.d/secpi-manager status
+● secpi-manager.service - LSB: SecPi Manager
+   Loaded: loaded (/etc/init.d/secpi-manager)
+   Active: active (running) since Mon 2016-02-08 23:38:20 CET; 1s ago
+  Process: 12917 ExecStop=/etc/init.d/secpi-manager stop (code=exited, status=0/SUCCESS)
+  Process: 12924 ExecStart=/etc/init.d/secpi-manager start (code=exited, status=0/SUCCESS)
+   CGroup: /system.slice/secpi-manager.service
+           └─12929 python /opt/secpi/manager/manager.py /opt/secpi
+
+Feb 08 23:38:20 raspberrypi2 secpi-manager[12924]: Starting system secpi-manager daemon:.
+Feb 08 23:38:20 raspberrypi2 systemd[1]: Started LSB: SecPi Manager.
+```
+The service is shown as **_"active (running)"_** and the spawned process with its process ID is shown.
