@@ -1,3 +1,4 @@
+* [Home]()
 * [Installation](Installation)
 * [Configuration](Configuration)
 * Guides
