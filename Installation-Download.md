@@ -1,4 +1,4 @@
-You first have to download the source code of the project. There are two ways to do this:
+You first have to download the source code of the project. There are three ways to do this:
 
 ## Download from Release Page
 You can download the latest stable release from the [releases page](https://github.com/dgray10/SecPi/releases) on Github. 
