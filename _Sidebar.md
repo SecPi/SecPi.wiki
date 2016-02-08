@@ -2,6 +2,7 @@
 * Guides
   * [Introduction to SecPi](Introduction)
   * [Installation](Installation)
+  * [Starting SecPi](Starting SecPi)
   * [Configuration](Configuration)
 * Customization
   * [Sensors](Sensors)
