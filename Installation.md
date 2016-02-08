@@ -4,7 +4,9 @@ This page describes how to install SecPi on your own Raspberry PI. The guide wil
 You first have to download the source code of the project. There are two ways to do this:
 
 #### Download from Release Page
-You can download the latest stable release from the [releases page](https://github.com/dgray10/SecPi/releases) on Github. Just download the attached source code either as zip or tar.gz file. Then extract the file to a folder of your liking. This won't be the final installation location, so you can extract it for example to your home directory.
+You can download the latest stable release from the [releases page](https://github.com/dgray10/SecPi/releases) on Github. 
+![download from releases page](http://i.imgur.com/VTxR7pN.png)
+Just download the attached source code either as zip or tar.gz file. Then extract the file to a folder of your liking. This won't be the final installation location, so you can extract it for example to your home directory.
 
 #### Clone Git Project
 You can clone the Git project with the following command:
