@@ -17,7 +17,7 @@
     * [Twitter](Twitter-Notification)
     * [Dropbox (experimental)](Dropbox-Notification)
     * SMS
-* [Installation & Operation Requirements](Requirements)
+* [Tested Systems](Tested Systems)
 * Release Notes
   * SecPi 1.0.0
 * [Roadmap](Roadmap)
