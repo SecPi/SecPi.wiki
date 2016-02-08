@@ -1,5 +1,8 @@
 temp
 
-![test](http://i.imgur.com/MEz9aZZ.png)
+![](http://i.imgur.com/MEz9aZZ.png)
+Figure 1
 
 ![](http://i.imgur.com/LMsBfKV.png)
+Figure 2
+
