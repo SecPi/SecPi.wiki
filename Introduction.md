@@ -15,7 +15,7 @@ The **manager** is the central component which handles all the workers (e.g. gen
 
 The **webinterface/webui** is a versatile interface where the user can configure his/her setups, look at the alarm history and view data (e.g. pictures) which was generated during an alarm. 
 
-In figure 1 we can see a SecPi setup where the focus is on the 
+In figure 1 we can see a SecPi setup where the focus lies on the architectural point of view. The manager is the central component where all the communication flows to. When the configuration changes (via Webinterface) the manager will generate a new configuration for every worker and send it to them. When an alarm occurs the worker will send a message to the manager who will then tell all the workers to perform their actions. After the workers performed their actions the generated data will be transferred to the manager.
 
 ![](http://i.imgur.com/LMsBfKV.png)
 _Figure 2 - Example map_
