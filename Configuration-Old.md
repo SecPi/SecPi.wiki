@@ -1,5 +1,3 @@
-# Configuration
-
 ## RabbitMQ
 
 Configuration for RabbitMQ Server with SSL.
