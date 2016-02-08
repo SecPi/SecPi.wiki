@@ -1,0 +1,1 @@
+This page describes how to start and stop the SecPi services and how to find some common problems.
