@@ -129,3 +129,7 @@ Depending on your choices the following files and folders will be created inside
 * `gen_cert.sh`: Script to generate and sign a certificate using the generated CA. Requires two parameters:
   * Certificate Name: the Subject/Common Name of the certificate (including the domain!)
   * Extensions: Either `client` or `server`, depending on the use of the certificate. For worker certificates this should be `client`. Only for webinterface or RabbitMQ server is `server` required (but this certificates should have already been generated for you).
+* `logging.conf`: Python logging config.
+* `data.db`: SQLite Database file which contains the config.
+
+
