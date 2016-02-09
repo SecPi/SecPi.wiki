@@ -4,6 +4,7 @@
   * [Installation](Installation)
   * [Starting SecPi](Starting SecPi)
   * [Configuration](Configuration)
+    * [Config Files](Config Files)
 * Customization
   * [Sensors](Sensors)
     * [GPIO Sensor (PIR)](GPIO-Sensor)
