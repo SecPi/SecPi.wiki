@@ -9,6 +9,7 @@ The following packages are required before the installation:
 * `rabbitmq-server`: Message Queueing Server (communication between manager, webinterface and worker). **Only required on manager!**
 * `python-pip`: installation tool for python modules
 * `python-dev`: required for netifaces python module
+* `usb_modeswitch`: required if you want to use a usb modem for SMS notifications
 
 To install on debian/raspbian:
 ```
