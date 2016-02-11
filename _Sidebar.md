@@ -18,7 +18,7 @@
     * [Mail](Mail-Notification)
     * [Twitter](Twitter-Notification)
     * [Dropbox (experimental)](Dropbox-Notification)
-    * SMS
+    * [SMS](SMS-Notification)
 * [Tested Systems](Tested Systems)
 * Release Notes
   * SecPi 1.0.0
