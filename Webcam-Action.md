@@ -1,4 +1,4 @@
-The Webcam action takes a series of pictures within a given interval.
+The Webcam action takes a series of pictures within a given interval. This action works with most USB webcams.
 
 **Parameters:**
 * path - Path for the webcam device.
