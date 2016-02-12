@@ -3,8 +3,10 @@ The parameters of a notifier are:
 * **id:** The ID of the notifier/notification in the database.
 * **params:** A dict which contains additional parameters for the notifier/notification (e.g. settings for the mail server). This parameters are defined on the webinterface.
 
-There is one function which has to be overriden:
+There are two functions which have to be overriden:
 ```python
 def notify(self, info):
+def cleanup(self):
 ```
 * **notify:** The notify method contains the code to inform the owner that an alarm has occurred. The info parameter is a dictionary which contains information about which sensor on which worker raised the alarm.
+* **cleanup:** When a new config is activated the old setup has to be deactivated and previously used resources should be cleaned up. E.g. Closing the connection to the USB modem
