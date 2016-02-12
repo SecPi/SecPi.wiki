@@ -1,4 +1,3 @@
-## Tested Operating Systems
 The SecPi project has been tested on the following platforms:  
 * Raspberry Pi model B with Raspbian GNU/Linux 7.8
 * Raspberry Pi 2 Model B with Raspbian GNU/Linux 8.0
