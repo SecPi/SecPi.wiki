@@ -1,4 +1,5 @@
-The notifier is a python script which is executed on the manager when an alarm was raised in order to send an alert with some information to the owner. When an alarm is raised there will be a configured time interval (default is 30 seconds) where the manager waits for data which is produced by the actions on the workers. Afterwards all configured notifiers will send their notifications. The Notifiers class is an abstract class which can be used to create custom notifications:  
+The notifier is a python script which is executed on the manager when an alarm was raised in order to send an alert with some information to the owner. When an alarm is raised there will be a configured time interval (default is 30 seconds) where the manager waits for data which is produced by the actions on the workers. Afterwards all configured notifiers will send their notifications.  
+The Notifiers class is an abstract class which can be used to create custom notifications:  
 ```python
 from tools.notifier import Notifier
 
