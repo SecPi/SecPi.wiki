@@ -8,3 +8,6 @@ With the SMS notification it is possible to send SMS messages via an attached US
 * network_timeout - Specifies the time the modem will wait for network coverage when trying to send a SMS. Default: 60 seconds
 * pin - SIM PIN, if there is no PIN configured you don't have to configure it. Default: No SIM PIN
 * recipients - List of phone numbers separated by ','.
+
+**Sample Config:**
+![](http://i.imgur.com/qjCpCMC.jpg)
