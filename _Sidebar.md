@@ -17,7 +17,7 @@
   * [Notifications](Notifiers)
     * [Mail](Mail-Notification)
     * [Twitter](Twitter-Notification)
-    * [Dropbox (experimental)](Dropbox-Notification)
+    * [Dropbox](Dropbox-Notification)
     * [SMS](SMS-Notification)
 * [Tested Systems](Tested Systems)
 * Release Notes
