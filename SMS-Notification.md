@@ -9,5 +9,5 @@ With the SMS notification it is possible to send SMS messages via an attached US
 * pin - SIM PIN, if there is no PIN configured you don't have to configure it. Default: No SIM PIN
 * recipients - List of phone numbers separated by ','.
 
-**Sample Config:**
+**Sample Config:**  
 ![](http://i.imgur.com/qjCpCMC.jpg)
