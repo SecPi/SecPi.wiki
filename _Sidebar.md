@@ -1,6 +1,6 @@
 * [Home](/dgray10/SecPi/wiki/)
 * Guides
-  * [Introduction to SecPi](Introduction)
+  * [Introduction](Introduction)
   * [Installation](Installation)
   * [Starting SecPi](Starting SecPi)
   * [Configuration](Configuration)
