@@ -7,7 +7,7 @@ The Twitter notification is able to send a direct message to a specified user. I
 ***
 
 * recipient - Single recipient or list of recipients separated by ','.
-* consumer_key -
-* consumer_secret -
-* access_token -
-* access_token_secret -
+* consumer_key
+* consumer_secret
+* access_token
+* access_token_secret
