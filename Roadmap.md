@@ -4,8 +4,5 @@
 * Fancy Config Page: A page where you can easily add a sensor or notifier with a preconfigured form. (see [#22](/dgray10/SecPi/issues/22))
 * Home Automation Integration: Integrate with home automation systems like homekit etc. (see [#21](/dgray10/SecPi/issues/21))
 * Make SecPi work with Python3
-* IPv6 Support
-* SMS Notification
 * UPS support
 * Make advanced parameters (data timeout, holddown state) configurable via webui
-* Cleanup for notifiers
