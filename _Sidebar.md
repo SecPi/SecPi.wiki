@@ -20,6 +20,6 @@
     * [Dropbox](Dropbox-Notification)
     * [SMS](SMS-Notification)
 * [Tested Systems](Tested Systems)
-* Release Notes
+* Release Notes & Known Issues
   * [SecPi 1.0.0](SecPi-1.0.0)
 * [Roadmap](Roadmap)
