@@ -21,5 +21,5 @@
     * [SMS](SMS-Notification)
 * [Tested Systems](Tested Systems)
 * Release Notes
-  * SecPi 1.0.0
+  * [SecPi 1.0.0](SecPi-1.0.0)
 * [Roadmap](Roadmap)
