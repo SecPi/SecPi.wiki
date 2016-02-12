@@ -1,7 +1,7 @@
 **Previous Step:** [Downloading the Project](Installation Download)
 
 
-This section describes which requirements need to be installed before the installation and which will be installed during the installation.
+This section describes which requirements need to be installed before the installation and which will be installed during the installation. Make sure that your SD card has at leaste 8GB of memory.
 
 ## Required OS Packages
 
