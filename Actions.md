@@ -1,4 +1,10 @@
-An action is a python script which is executed after a sensor detected something. Similar to the Sensor class the Action class is an abstract base class which can be used to create custom actions.
+An action is a python script which is executed after a sensor detected something. Similar to the Sensor class the Action class is an abstract base class which can be used to create custom actions:
+
+```python
+from tools.action import Action
+
+class MyAction(Action):
+```
 
 The parameters of an action are:
 * **id:** The ID of the action in the database.
