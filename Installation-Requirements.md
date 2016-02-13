@@ -9,11 +9,12 @@ The following packages are required before the installation:
 * `rabbitmq-server`: Message Queueing Server (communication between manager, webinterface and worker). **Only required on manager!**
 * `python-pip`: installation tool for python modules
 * `python-dev`: required for netifaces python module
+* `python-openssl`: already installed on Raspberry Pi but not on Banana Pi
 
 To install on debian/raspbian:
 ```
 apt-get update
-apt-get install python-pip python-dev
+apt-get install python-pip python-dev python-openssl
 apt-get install rabbitmq-server
 ```
 Make sure that your pip version is >1.5 because otherwise the installation of the tweepy module will fail. To update your pip version type `pip install 'pip>1.5' --upgrade`.
