@@ -16,6 +16,7 @@ apt-get update
 apt-get install python-pip python-dev
 apt-get install rabbitmq-server
 ```
+Make sure that your pip version is >1.5 because otherwise the installation of the tweepy module will fail. To update your pip version type `pip install 'pip>1.5' --upgrade`.
 
 ## Installed Python Packages
 Following packages will be automatically installed during the installation using pip:
