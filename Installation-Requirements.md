@@ -31,6 +31,7 @@ SQLAlchemy>=1.0.4
 tweepy
 logging
 netifaces
+python-gsmmodem
 ```
 For an always up to date list see [the source code](../blob/master/requirements.txt).
 
