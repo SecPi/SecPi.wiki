@@ -6,7 +6,7 @@ There you can directly activate or deactivate your setups. After activating your
 
 The SecPi webinterface is also available for mobile devices:
 
-![mobile interface](http://i.imgur.com/dbqhxjq.png)
+![mobile interface](http://i.imgur.com/dbqhxjq.png?1)
 
 
 So when you come home, you can connect to your wifi from your phone and deactivate your SecPi before entering your home.
