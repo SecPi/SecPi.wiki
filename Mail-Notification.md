@@ -8,7 +8,6 @@ Module: mailer
 * recipient - Email address of the recipient/receiver (To).
 * subject - Email subject.
 * text - Text that should be included within the email.
-* data_dir - Directory which is searched for files to attach to the email.
 * smtp_address - Address/name of the mail server.
 * smtp_port - Port of the mail server.
 * smtp_user - Username/email address which is used for authentication.
