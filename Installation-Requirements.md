@@ -33,6 +33,7 @@ tweepy
 logging
 netifaces
 python-gsmmodem
+pyopenssl
 ```
 For an always up to date list see [the source code](../blob/master/requirements.txt).
 
