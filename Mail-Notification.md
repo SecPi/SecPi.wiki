@@ -12,4 +12,7 @@ Module: mailer
 * smtp_port - Port of the mail server.
 * smtp_user - Username/email address which is used for authentication.
 * smtp_pass - Password which is used for authentication.
-* smtp_security - Which kind of security is used when talking to the SMTP/Mail server. Supported modes are: STARTTLS, SSL, NOSSL, NOAUTH_NOSSL, NOAUTH_SSL and NOAUTH_STARTTLS.
+* smtp_security - Which kind of security is used when talking to the SMTP/Mail server. Supported modes are: STARTTLS, SSL, NOSSL, NOAUTH_NOSSL, NOAUTH_SSL and NOAUTH_STARTTLS.  
+
+**Sample Config:**  
+![](https://i.imgur.com/Al9qye6.jpg)
