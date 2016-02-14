@@ -64,7 +64,9 @@ Following things have to be configured:
 
 ### Sensor Parameters
 Most of the sensor will require some additional input. The parameters below the sensor are exactly for this. The parameters always have a key, value and description as well as an reference ID which references a sensor.
+
 ![sensor parameter](http://i.imgur.com/jpHRbBv.png)
+
 The description can be left blank on most of the objects you create.
 
 To find out which parameters a sensor requires, please visit the [Available Classes](Available-Classes) and/or the specific sensor wiki page.
