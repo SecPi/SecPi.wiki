@@ -7,4 +7,7 @@ Module: temperature_sensor
 * device_id - Serial number/id under which the sensor will appear at /sys/bus/w1/devices/.
 * min - Minimum temperature which is allowed.
 * max - Maximum temperature which is allowed.
-* bouncetime - Time where the sensor will not trigger again after it detected something.
+* bouncetime - Time where the sensor will not trigger again after it detected something.  
+
+**Sample Config:**  
+![](https://i.imgur.com/VyiHzSR.jpg)
