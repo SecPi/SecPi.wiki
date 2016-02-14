@@ -2,8 +2,8 @@ With the SMS notification it is possible to send SMS messages via an attached US
 
 Note: The default value is automatically used if the parameter is not specified.  
 
-Class: Sms  
-Module: sms  
+Class: `Sms`  
+Module: `sms`  
 
 **Parameters:**
 * port - Device file name of the modem. E.g. /dev/ttyUSB0
