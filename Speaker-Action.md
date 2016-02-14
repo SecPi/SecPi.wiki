@@ -8,16 +8,4 @@ Module: speaker
 * repetitions - Number of times the audio file should be played.
 
 **Sample config:**
-```json
-"actions": [
-        {
-            "id": 15,
-            "module": "speaker",
-            "class": "Speaker",
-            "params": {
-            	"path_to_audio": "/var/tmp/secpi/alarm.mp3",
-            	"repetitions": 3
-            }
-        }
-    ]
-```
+![](https://i.imgur.com/YOn2TQA.jpg)
