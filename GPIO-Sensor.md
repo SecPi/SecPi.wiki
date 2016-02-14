@@ -7,7 +7,7 @@ Module: `gpio_sensor`
 
 **Parameters for the Sensor:**
 * gpio - Specifies the GPIO pin number (BCM format)  
-* bouncetime - Time where the sensor will not trigger again after it detected something.
+* bouncetime - Time (in milliseconds) where the sensor will not trigger again after it detected something.
 
 **Sample Config:**  
 ![](https://i.imgur.com/KKCFJcK.jpg)
