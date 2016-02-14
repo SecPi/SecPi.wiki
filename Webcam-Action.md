@@ -1,7 +1,7 @@
 The Webcam action takes a series of pictures within a given interval. This action works with most USB webcams.  
 
-Class: Webcam  
-Module: webcam  
+Class: `Webcam`  
+Module: `webcam`  
 
 **Parameters:**
 * path - Path for the webcam device.
