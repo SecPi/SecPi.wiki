@@ -55,9 +55,16 @@ When adding a new sensor you will see this input dialog:
 You can already see an example configuration in the screenshot. This will add a GPIO sensor to the first zone. Currently you have to remember the ID of your worker and the zone you want the sensor to be in. (This might be replaced with names in a future release.)
 
 Following things have to be configured:
-* Name: A name for the sensor.
-* Description: A description for the sensor.
-* Zone ID: The ID of the zone you want to add the sensor to. The ID can be found in the first column of the zones table.
-* Worker ID: The ID of the worker the sensor is attached to. The ID can also be found in the first column of the workers table on the "Workers" tab.
-* Class: The name of the sensor class you want to use. For available classes see the [wiki page](Available-Classes).
-* Module: The module of the sensor class. Also see the [wiki page](Available-Classes).
+* **Name:** A name for the sensor.
+* **Description:** A description for the sensor.
+* **Zone ID:** The ID of the zone you want to add the sensor to. The ID can be found in the first column of the zones table.
+* **Worker ID:** The ID of the worker the sensor is attached to. The ID can also be found in the first column of the workers table on the "Workers" tab.
+* **Class:** The name of the sensor class you want to use. For available classes see the [wiki page](Available-Classes).
+* **Module:** The module of the sensor class. Also see the [wiki page](Available-Classes).
+
+### Sensor Parameters
+Most of the sensor will require some additional input. The parameters below the sensor are exactly for this. The parameters always have a key, value and description as well as an reference ID which references a sensor.
+![sensor parameter](http://i.imgur.com/jpHRbBv.png)
+The description can be left blank on most of the objects you create.
+
+To find out which parameters a sensor requires, please visit the [Available Classes](Available-Classes) and/or the specific sensor wiki page.
