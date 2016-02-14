@@ -10,18 +10,6 @@ Module: gpio_sensor
 * bouncetime - Time where the sensor will not trigger again after it detected something.
 
 **Sample Config:**
-```json
-    "sensors": [
-        {
-            "id": 217,
-            "module": "gpio_sensor",
-            "class": "GPIOSensor",
-            "params": {
-                "gpio": "17",
-                "bouncetime": "30000"
-            }
-        }
-    ]
-```
+![](https://i.imgur.com/KKCFJcK.jpg)
 
 Sensor we tested: http://www.amazon.de/WINGONEER-Pyroelectrische-Infrarot-Bewegung-Detektor/dp/B00BJMNV90/ref=sr_1_4?ie=UTF8&qid=1455294590&sr=8-4&keywords=pir+sensor
