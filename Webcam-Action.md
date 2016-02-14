@@ -11,3 +11,4 @@ Module: webcam
 * interval - Time (in seconds) between the pictures.
 
 **Sample Config:**  
+![](https://i.imgur.com/k4Kv6A7.jpg)
