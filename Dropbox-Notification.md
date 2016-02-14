@@ -5,4 +5,7 @@ Class: Dropbox_Dropper
 Module: dropbox_dropper  
 
 **Parameters:**
-* access_token - Access token for your Dropbox account.
+* access_token - Access token for your Dropbox account.  
+
+**Sample Config:**  
+![](https://i.imgur.com/Al9qye6.jpg)
