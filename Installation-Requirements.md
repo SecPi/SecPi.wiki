@@ -7,7 +7,7 @@ This section describes which requirements need to be installed before the instal
 
 The following packages are required before the installation:
 * `rabbitmq-server`: Message Queueing Server (communication between manager, webinterface and worker). **Only required on manager!**
-* `libffi-dev`: Required for PyOpenSSL dependencies. **Only required for webinterface!**
+* `libffi-dev`: Required for PyOpenSSL dependencies.
 * `python-pip`: installation tool for python modules
 * `python-dev`: required for netifaces python module
 * `python-openssl`: already installed on Raspberry Pi but not on Banana Pi
