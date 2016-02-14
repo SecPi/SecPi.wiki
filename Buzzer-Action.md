@@ -5,7 +5,7 @@ Module: `buzzer`
 
 **Parameters:**
 * gpio_pin - Specifies the GPIO pin number (BCM format)
-* duration - Duration time (seconds) of making noise (in seconds)
+* duration - Duration time of making noise (in seconds)
 
 **Sample Config:**
 ![](https://i.imgur.com/BSBB0RK.jpg)
