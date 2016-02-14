@@ -8,16 +8,4 @@ Module: buzzer
 * duration - Duration time of making noise (in seconds)
 
 **Sample Config:**
-```json
-"actions": [
-        {
-            "id": 14,
-            "module": "buzzer",
-            "class": "Buzzer",
-            "params": {
-            	"duration": "30",
-            	"gpio_pin": "17"
-            }
-        }
-    ]
-```
+![](https://i.imgur.com/BSBB0RK.jpg)
