@@ -9,7 +9,7 @@ Module: gpio_sensor
 * gpio - Specifies the GPIO pin number (BCM format)  
 * bouncetime - Time where the sensor will not trigger again after it detected something.
 
-**Sample Config:**
+**Sample Config:**  
 ![](https://i.imgur.com/KKCFJcK.jpg)
 
 Sensor we tested: http://www.amazon.de/WINGONEER-Pyroelectrische-Infrarot-Bewegung-Detektor/dp/B00BJMNV90/ref=sr_1_4?ie=UTF8&qid=1455294590&sr=8-4&keywords=pir+sensor
