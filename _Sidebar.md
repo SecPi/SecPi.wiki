@@ -4,6 +4,7 @@
   * [Installation](Installation)
   * [Starting SecPi](Starting SecPi)
   * [Configuration](Configuration)
+    * [Creating a Setup](Creating a Setup)
     * [Config Files](Config Files)
 * Customization
   * [Sensors](Sensors)
