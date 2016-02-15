@@ -34,3 +34,5 @@ A **setup** consists of one or multiple zones which should be monitored. In our 
 When activating or deactivating SecPi we only have to choose the setup which we want to be monitored.  
 
 Note: Actions and Notifiers are globally active or inactive, they are not associated with zones or setups.
+
+**Next Step:** [Installation](Installation)
