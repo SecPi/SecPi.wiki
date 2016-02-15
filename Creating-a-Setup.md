@@ -10,10 +10,10 @@ With a click on the green plus button you can add a new worker. It will show you
 ![Configure Worker](http://i.imgur.com/MCKS7XD.png)
 
 You have to enter the following data:
-* Name: A name for the worker. This can be freely defined.
-* IP Address: This is the IP address of the worker. This one will be used to identify the worker on it's first start. It will get its Pi ID at the first start and remember it for the next time.
-* Description: A description for your worker (maybe something like "at the front door", "at the garage" etc.)
-* Active: If the worker is active or not. You can deactivate a worker completely with this checkbox.
+* **Name:** A name for the worker. This can be freely defined.
+* **IP Address:** This is the IP address of the worker. This one will be used to identify the worker on it's first start. It will get its Pi ID at the first start and remember it for the next time.
+* **Description:** A description for your worker (maybe something like "at the front door", "at the garage" etc.)
+* **Active:** If the worker is active or not. You can deactivate a worker completely with this checkbox.
 
 With a click on the save button, the data is written to the database and shown in the table:
 
