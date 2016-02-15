@@ -9,5 +9,5 @@ With the Alarm Data tab you are able to view the data which was generated during
 ![](https://i.imgur.com/oRzJnKi.jpg)
 
 # Alarms (& Logs)
-The Alarms tab shows all the alarm and log messages which were generated.  
+The Alarms tab shows all the alarm and log messages which were generated. The table for Log messages can be found below the table for alarms.  
 ![](http://i.imgur.com/a87c91T.jpg)
