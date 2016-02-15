@@ -11,7 +11,7 @@
     * [Initial Worker Setup](Worker-Setup)
     * [Activating SecPi](Activating SecPi)
     * [Config Files](Config Files)
-  * [Viewing Alarms & Logs](Viewing-Alarms)
+  * [Viewing Alarms & Logs](Viewing-Alarms-&-Logs)
 * Customization
   * [Available Classes](Available-Classes)
   * [Sensors](Sensors)
