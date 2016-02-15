@@ -115,6 +115,6 @@ Generally they are configured like actions:
 
 They also have parameters like before.
 
-The notifiers don't have to be assigned to a worker because they are executed on the manager. You can deactivate them by setting the "Active" property of a notifier.
+The notifiers don't have to be assigned to a worker because they are executed on the manager. You can deactivate them by setting the "Active" property of a notifier.  
 
-**Next Step:** [Activating SecPi](Activating SecPi)
+**Next Step:** [Worker Setup](Worker Setup)
