@@ -7,6 +7,7 @@
     * [Creating a Setup](Creating a Setup)
     * [Config Files](Config Files)
 * Customization
+  * [Available Classes](Available-Classes)
   * [Sensors](Sensors)
     * [GPIO Sensor (PIR)](GPIO-Sensor)
     * [Temperature Sensor](Temperature-Sensor)
