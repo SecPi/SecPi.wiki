@@ -5,6 +5,7 @@
   * [Starting SecPi](Starting SecPi)
   * [Configuration](Configuration)
     * [Creating a Setup](Creating a Setup)
+    * [Activating SecPi](Activating SecPi)
     * [Config Files](Config Files)
 * Customization
   * [Available Classes](Available-Classes)
