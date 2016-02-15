@@ -3,7 +3,7 @@ A worker can run on the same system as the manager, but can also be deployed on 
 ### Deploying another worker
 When deploying a worker which is not running on the same system as the manager the certificates for the new worker have to be created on the manager and transferred to the new worker (e.g. via `scp`). To generate new certificate execute `/opt/secpi/gen_cert.sh workerX.secpi.local client` where X can be a continuous number. Afterwards the generated files `worker2.secpi.local.cert.pem`, `worker2.secpi.local.key.pem` and the CA certificate `cacert.pem` have to be transferred to the new worker (`/opt/secpi/certs/`) and the config file (`/opt/secpi/worker/config.json`) has to be adapted:
 ```
-json
+JSON
 {
      "rabbitmq":{
          "master_ip": "192.168.0.102",
