@@ -10,3 +10,6 @@ The SecPi webinterface is also available for mobile devices:
 
 
 So when you come home, you can connect to your wifi from your phone and deactivate your SecPi before entering your home.
+
+
+**Next Step:** [Viewing Alarms & Logs](Viewing Alarms & Logs)
