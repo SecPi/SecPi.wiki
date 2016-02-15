@@ -22,7 +22,7 @@
     * [Buzzer](Buzzer-Action)
     * [Speaker](Speaker-Action)
     * [Webcam](Webcam-Action)
-  * [Notifications](Notifiers)
+  * [Notifiers](Notifiers)
     * [Mail](Mail-Notification)
     * [Twitter](Twitter-Notification)
     * [Dropbox](Dropbox-Notification)
