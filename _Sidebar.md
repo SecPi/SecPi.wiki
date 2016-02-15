@@ -10,6 +10,7 @@
     * [Creating a Setup](Creating a Setup)
     * [Activating SecPi](Activating SecPi)
     * [Config Files](Config Files)
+  * [Viewing Alarms](Viewing-Alarms)
 * Customization
   * [Available Classes](Available-Classes)
   * [Sensors](Sensors)
