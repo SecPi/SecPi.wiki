@@ -5,6 +5,7 @@
     * [Download](Installation-Download)
     * [Installing Requirements](Installation-Requirements)
     * [SecPi Installer](Installation-SecPi)
+    * [Updating SecPi](Updating-SecPi)
   * [Starting SecPi](Starting SecPi)
   * [Configuration](Configuration)
     * [Creating a Setup](Creating a Setup)
