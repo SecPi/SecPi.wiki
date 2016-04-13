@@ -1,4 +1,4 @@
-1. Download and extract the package.  
+1. Download and extract the package on your Pi's.  
 2. Call the install script to update your SecPi installation:  
 
 `./install.sh --update all`   --> updates the worker, manager and webinterface  
