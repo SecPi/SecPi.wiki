@@ -1,7 +1,7 @@
 **Previous Step:** [Downloading the Project](Installation Download)
 
 
-This section describes which requirements need to be installed before the installation and which will be installed during the installation. Make sure that your SD card has at least 8GB of memory.
+This section describes which requirements need to be installed before the installation and which will be installed during the installation. Make sure that your SD card has at least 8GB of memory. You might have to expand the filesystem on the Pi because when you write the image not all of the space is used (http://elinux.org/RPi_raspi-config).
 
 ## Required OS Packages
 
