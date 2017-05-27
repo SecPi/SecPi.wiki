@@ -8,7 +8,7 @@
     * [Updating SecPi](Updating-SecPi)
   * [Starting SecPi](Starting SecPi)
   * [Configuration](Configuration)
-    * [Creating a Setup](Creating a Setup)
+    * [Creating a Setup](Creating-a-Setup)
     * [Initial Worker Setup](Worker-Setup)
     * [Activating SecPi](Activating SecPi)
     * [Config Files](Config Files)
