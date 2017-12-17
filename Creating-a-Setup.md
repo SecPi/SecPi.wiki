@@ -117,4 +117,4 @@ They also have parameters like before.
 
 The notifiers don't have to be assigned to a worker because they are executed on the manager. You can deactivate them by setting the "Active" property of a notifier.  
 
-**Next Step:** [Worker Setup](Worker Setup)
+**Next Step:** [Worker Setup](Worker-Setup)
