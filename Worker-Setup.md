@@ -16,4 +16,4 @@ When deploying a worker which is not running on the same system as the manager t
 }
 ```
 
-**Next Step:** [Activating SecPi](Activating SecPi)
+**Next Step:** [Activating SecPi](Activating-SecPi)
