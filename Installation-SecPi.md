@@ -1,4 +1,4 @@
-**Previous Step:** [Installing Requirements](Installation Requirements)
+**Previous Step:** [Installing Requirements](Installation-Requirements)
 
 To install SecPi on your system simply start the `install.sh` script inside the previously downloaded folder.
 ```
