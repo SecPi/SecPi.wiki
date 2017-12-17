@@ -76,6 +76,6 @@ Depending on your choices the following files and folders will be created inside
 * `logging.conf`: Python logging config.
 * `data.db`: SQLite Database file which contains the config.
 
-The three main folders (`manager`, `webinterface` and `worker`) each contain a `config.json` file which contains some configuration values for each component to start. More information about the `config.json` files can be found [here](Config Files).
+The three main folders (`manager`, `webinterface` and `worker`) each contain a `config.json` file which contains some configuration values for each component to start. More information about the `config.json` files can be found [here](Config-Files).
 
 **Next Step:** [Starting SecPi](Starting-SecPi)
