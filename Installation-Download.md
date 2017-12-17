@@ -23,4 +23,4 @@ You can also download the latest snapshot from the Github page. On the main page
 After downloading the file, extract it to a folder of your liking. This won't be the final installation location, so you can extract it for example to your home directory.
 
 
-**Next Step:** [Installing Requirements](Installation Requirements)
+**Next Step:** [Installing Requirements](Installation-Requirements)
