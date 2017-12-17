@@ -1,7 +1,7 @@
 Here we will describe how to configure your SecPi installation.
 
 # The Webinterface
-After [installing](Installation) and [starting](Starting SecPi) your SecPi you can access the webinterface. By default it runs on port 8443 with HTTPS. You can access it as following:
+After [installing](Installation) and [starting](Starting-SecPi) your SecPi you can access the webinterface. By default it runs on port 8443 with HTTPS. You can access it as following:
 ```
 https://<rpi>:8443/
 ```
