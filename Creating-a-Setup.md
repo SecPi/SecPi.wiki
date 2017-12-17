@@ -1,4 +1,4 @@
-After you have [started](Starting SecPi) the webinterface you can begin to configure your setup. The first thing you have to do is configure your workers.
+After you have [started](Starting-SecPi) the webinterface you can begin to configure your setup. The first thing you have to do is configure your workers.
 
 # Configuring a Worker
 Click on the "Worker" tab of the webinterface to show the list of workers and the assigned [actions](Actions).
