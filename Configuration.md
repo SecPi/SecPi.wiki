@@ -13,4 +13,4 @@ You might get a certificate warning because of the automatically generated certi
 
 This page contains a dropdown list to activate and deactivate your setups and the unacknowledged alarms and log messages. The alarms and log messages are automatically refreshed every 5 seconds. You can stop and start this refresh with the according buttons. You can acknowledge all messages with the _"acknowledge all"_ button (surprise!). On your first start there shouldn't be any messages but after you start using SecPi this page will show you the most important things.
 
-**Next Step:** [Creating a Setup](Creating a Setup)
+**Next Step:** [Creating a Setup](Creating-a-Setup)
